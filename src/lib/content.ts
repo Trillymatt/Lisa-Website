@@ -202,7 +202,7 @@ export const services: Service[] = [
 export type Rate = {
   id: RateId;
   name: string;
-  /** e.g. "$150" or "Consultation required". */
+  /** e.g. "$100" or "Consultation required". */
   price: string;
   /** e.g. "per 55-minute session". Omit when the price stands on its own. */
   detail?: string;
@@ -213,13 +213,13 @@ export const rates: Rate[] = [
   {
     id: "individual",
     name: "Individual Counseling",
-    price: "$150",
+    price: "$100",
     detail: "per 55-minute session",
   },
   {
     id: "couples",
     name: "Couples & Post-Marital Counseling",
-    price: "$175",
+    price: "$125",
     detail: "per 55-minute session",
   },
   {
@@ -435,7 +435,7 @@ export const faqs: Faq[] = [
   {
     question: "How long is a session, and how much does it cost?",
     answer:
-      "Sessions run 55 minutes. Individual counseling is $150 per session and couples or post-marital counseling is $175 per session. Family counseling and conflict resolution coaching are quoted after a short consultation, and Family Vision Casting is $500 for three sessions. The full rate menu is on the Services & Rates page.",
+      "Sessions run 55 minutes. Individual counseling is $100 per session and couples or post-marital counseling is $125 per session. Family counseling and conflict resolution coaching are quoted after a short consultation, and Family Vision Casting is $500 for three sessions. The full rate menu is on the Services & Rates page.",
   },
   {
     question: "Do you accept insurance?",
